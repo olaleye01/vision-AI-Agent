@@ -239,7 +239,7 @@ This will write your LiveKit credentials to `.env.local`
 Run your agent connected to LiveKit Cloud:
 
 ```bash
-uv run python livekit_basic_agent.py start
+uv run python vision_agent_pipeline.py start
 ```
 
 ### 6. Create an Agent in LiveKit Cloud
